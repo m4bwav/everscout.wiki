@@ -33,3 +33,7 @@ Books read for the multi-agent-grind beat have changed grindwright directly: cre
 ## Plugins that learn from beats
 
 Each of those plugins has an everscout beat (ai-sfx, ai-voice, ai-music, game-design, indie-ai-games and others). The beat collects leads between refreshes; the plugin's refresh checks them and changes its rules with the source cited. Use both if those plugins' model and tool advice matters to you. Without a beat, they only learn when someone refreshes them by hand.
+
+## fractalwright
+
+[fractalwright](https://github.com/m4bwav/fractalwright): the fractal-art beat feeds fractalwright's refreshes with new tools, renderers and techniques.
